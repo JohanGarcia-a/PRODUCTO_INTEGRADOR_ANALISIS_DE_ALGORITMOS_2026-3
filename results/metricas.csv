@@ -1,0 +1,21 @@
+n,m,estrategia,tiempo_ms,memoria_kb,costo_ruta,optimalidad_pct
+10,45,Fuerza Bruta (Podada),0.0288,1.41,15.07,100.00
+10,45,BFS,0.0247,0.59,31.33,48.10
+10,45,Voraz (Vecino+Cercano),0.0044,0.26,24.24,62.17
+10,45,Dijkstra (Extra),0.0500,0.88,15.07,100.00
+50,225,Fuerza Bruta (Podada),NaN,NaN,NaN,NaN
+50,225,BFS,0.0178,1.80,65.19,93.02
+50,225,Voraz (Vecino+Cercano),0.0275,1.56,INF,0.00
+50,225,Dijkstra (Extra),0.0452,3.79,60.64,100.00
+100,450,Fuerza Bruta (Podada),NaN,NaN,NaN,NaN
+100,450,BFS,0.0653,2.83,44.23,65.75
+100,450,Voraz (Vecino+Cercano),0.0164,1.31,INF,0.00
+100,450,Dijkstra (Extra),0.0602,3.46,29.08,100.00
+500,2250,Fuerza Bruta (Podada),NaN,NaN,NaN,NaN
+500,2250,BFS,0.0718,16.78,22.24,100.00
+500,2250,Voraz (Vecino+Cercano),0.0115,2.56,252.70,8.80
+500,2250,Dijkstra (Extra),0.0299,9.90,22.24,100.00
+1000,4500,Fuerza Bruta (Podada),NaN,NaN,NaN,NaN
+1000,4500,BFS,0.1473,36.26,43.00,100.00
+1000,4500,Voraz (Vecino+Cercano),0.0476,9.02,INF,0.00
+1000,4500,Dijkstra (Extra),0.3219,48.17,43.00,100.00
